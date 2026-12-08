@@ -20,8 +20,11 @@
             background: #fff;
         }
         /* Google's embedded editor isn't editable on phones: show just the buttons there */
+        .mobile-hint { display: none; text-align: center; color: #2c7873; margin-bottom: 0.8rem; }
+        .mobile-hint .arrow { display: block; font-size: 1.6rem; line-height: 1.2; }
         @media (max-width: 768px) {
             .sheet-frame { display: none; }
+            .mobile-hint { display: block; }
         }
     </style>
 </head>
@@ -35,6 +38,9 @@
     <section id="budget" style="margin-top: 80px;">
         <h2>Budget</h2>
         <div class="divider" style="margin-bottom: 1.5rem;"></div>
+
+        <p class="mobile-hint">The embedded sheet doesn't work on mobile, so open it here
+            <span class="arrow" aria-hidden="true">&darr;</span></p>
 
         <div class="actions">
             <a class="btn" href="https://docs.google.com/spreadsheets/d/1vZBk9b5zl0BsKfTESD00ccj8maP1nVkVGfxY7YL-W_k/edit" target="_blank" rel="noopener">Open in Google Sheets</a>
