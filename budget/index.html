@@ -9,8 +9,8 @@
     <link rel="stylesheet" href="/styles.css">
     <style>
         #budget { max-width: 1400px; padding: 2rem 1rem 3rem; }
-        #budget .note { text-align: center; color: #555; max-width: 600px; margin: 0 auto 1rem; }
-        #budget a.btn { display: block; width: fit-content; text-decoration: none; margin: 1rem auto 2rem; }
+        .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin-bottom: 2rem; }
+        .actions .btn { display: inline-block; margin: 0; text-decoration: none; }
         .sheet-frame {
             width: 100%;
             height: 80vh;
@@ -32,8 +32,10 @@
         <h2>Budget</h2>
         <div class="divider" style="margin-bottom: 1.5rem;"></div>
 
-        <p class="note">Private to Marilyn and Ian. You'll need to be signed in to the Google account this sheet was shared with.</p>
-        <a class="btn" href="https://docs.google.com/spreadsheets/d/1vZBk9b5zl0BsKfTESD00ccj8maP1nVkVGfxY7YL-W_k/edit" target="_blank" rel="noopener">Open in Google Sheets</a>
+        <div class="actions">
+            <a class="btn" href="https://docs.google.com/spreadsheets/d/1vZBk9b5zl0BsKfTESD00ccj8maP1nVkVGfxY7YL-W_k/edit" target="_blank" rel="noopener">Open in Google Sheets</a>
+            <a class="btn" href="https://drive.google.com/drive/folders/1ZZtQS1eISPdi5wLfy4qr0NECcdRTDL8M" target="_blank" rel="noopener">Upload a contract</a>
+        </div>
 
         <iframe class="sheet-frame" title="Wedding budget spreadsheet"
                 src="https://docs.google.com/spreadsheets/d/1vZBk9b5zl0BsKfTESD00ccj8maP1nVkVGfxY7YL-W_k/edit?rm=minimal"></iframe>
