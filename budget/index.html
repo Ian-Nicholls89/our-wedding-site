@@ -19,6 +19,10 @@
             border-radius: 8px;
             background: #fff;
         }
+        /* Google's embedded editor isn't editable on phones: show just the buttons there */
+        @media (max-width: 768px) {
+            .sheet-frame { display: none; }
+        }
     </style>
 </head>
 <body>
